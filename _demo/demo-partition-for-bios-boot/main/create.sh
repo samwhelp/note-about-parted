@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
 
+
 source config.sh
+
 
 echo
 echo ":: create partition"
@@ -11,6 +13,7 @@ sudo parted --script -- "${REF_TARGET_DEVICE}" \
 	mkpart primary 2M '-1' \
 	set 1 bios_grub on \
 	print
+
 
 echo
 echo ":: lsblk \"${REF_TARGET_DEVICE}\""

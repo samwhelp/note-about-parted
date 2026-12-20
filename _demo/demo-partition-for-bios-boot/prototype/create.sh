@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 
+
 sudo parted --script -- "/dev/sdc" \
 	mktable gpt \
 	mkpart primary 1M 2M \
